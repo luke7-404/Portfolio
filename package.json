@@ -1,0 +1,20 @@
+{
+  "name": "portfolio_project",
+  "version": "1.0.0",
+  "description": "This is a project that will be developed to host my programming projects as well as my photography photos",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "beginner",
+    "beginner project",
+    "portfolio website",
+    "Web dev"
+  ],
+  "author": "Lucas",
+  "license": "GNU AGPLv3",
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  }
+}
