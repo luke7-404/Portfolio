@@ -34,14 +34,14 @@ body {
   mask-image: radial-gradient(
     circle at center,
     transparent 0,
-    transparent min(52vw, 210px),
-    #000 min(60vw, 242px)
+    transparent min(38vmin, 350px),
+      #000 min(46vmin, 400px)
   );
   -webkit-mask-image: radial-gradient(
     circle at center,
     transparent 0,
-    transparent min(52vw, 210px),
-    #000 min(60vw, 242px)
+    transparent min(38vmin, 350px),
+      #000 min(46vmin, 400px)
   );
 }
 
@@ -56,8 +56,7 @@ body {
 
 .doughnut-nav {
   position: relative;
-  width: 360px;
-  max-width: 90vw;
+  width: min(80vmin, 90vw, 760px);
   aspect-ratio: 1 / 1;
 }
 

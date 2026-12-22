@@ -118,7 +118,12 @@ new FinisherHeader({
     path.setAttribute("d", createWedgePath(startDegrees, endDegrees));
 
     const activate = () => {
-      window.location.href = `content/${text}.html`
+      const direction = toRadians(middleDegrees + 180);
+      window.navigateWithSlide(
+        `content/${text}.html`,
+        Math.cos(direction),
+        Math.sin(direction),
+      );
     };
 
     button.addEventListener("click", activate);

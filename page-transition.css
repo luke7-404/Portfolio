@@ -1,0 +1,115 @@
+html {
+  isolation: isolate;
+  background-color: #000;
+}
+
+html::before {
+  position: fixed;
+  inset: -8px;
+  z-index: -1;
+  background-image: radial-gradient(circle, #e0e1f4 2px, transparent 2px);
+  background-size: 16.5px 16.5px;
+  filter: blur(1.6px);
+  pointer-events: none;
+  content: "";
+}
+
+html.page-leaving body,
+html.page-entering body {
+  transition: transform 560ms cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
+}
+
+html.page-leaving body,
+html.page-entering body {
+  transform: translate3d(var(--page-slide-x), var(--page-slide-y), 0);
+}
+
+html.page-entering.page-entered body {
+  transform: translate3d(0, 0, 0);
+}
+
+.content-page-body {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  color: #eef7ff;
+  background-color: #000;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.content-page-body::before {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: radial-gradient(circle, #e0e1f4 2px, transparent 2px);
+  background-size: 16.5px 16.5px;
+  filter: blur(1.6px);
+  pointer-events: none;
+  content: "";
+}
+
+.content-page {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  display: grid;
+  align-content: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: min(100%, 960px);
+  margin: 0 auto;
+  padding: clamp(2rem, 7vw, 5rem);
+}
+
+.content-page h1 {
+  margin: 1.5rem 0 0;
+  color: #eef7ff;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  text-shadow: 0 0 28px rgba(0, 229, 255, 0.2);
+}
+
+.content-page-back {
+  position: fixed;
+  top: clamp(1rem, 3vw, 2rem);
+  left: clamp(1rem, 3vw, 2rem);
+  z-index: 2;
+  display: grid;
+  width: 2.75rem;
+  aspect-ratio: 1;
+  place-items: center;
+  color: #00e5ff;
+  filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.35));
+  transition: color 180ms ease, filter 180ms ease;
+}
+
+.content-page-back:hover,
+.content-page-back:focus-visible {
+  color: #eef7ff;
+  filter: drop-shadow(0 0 12px rgba(0, 229, 255, 0.75));
+}
+
+.content-page-back svg {
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.content-page a {
+  width: fit-content;
+  color: #00e5ff;
+  text-decoration: none;
+}
+
+.content-page a:hover,
+.content-page a:focus-visible {
+  text-decoration: underline;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.page-leaving body,
+  html.page-entering body {
+    transition-duration: 1ms;
+  }
+}
