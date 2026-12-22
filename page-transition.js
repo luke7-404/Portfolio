@@ -1,6 +1,6 @@
 (() => {
   const root = document.documentElement;
-  const transitionDuration = 560;
+  const transitionDuration = 720;
   const reducedMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)",
   ).matches;

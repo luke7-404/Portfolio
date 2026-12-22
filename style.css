@@ -56,13 +56,13 @@ body {
 
 .doughnut-nav {
   position: relative;
-  width: min(80vmin, 90vw, 760px);
+  width: min(90vmin, 90vw, 760px);
   aspect-ratio: 1 / 1;
 }
 
 .doughnut-nav::before {
   position: absolute;
-  inset: -32px;
+  inset: -8%;
   z-index: 0;
   border-radius: 50%;
   background: radial-gradient(
@@ -71,8 +71,8 @@ body {
     rgba(5, 10, 25, 0.04) 72%,
     transparent 100%
   );
-  backdrop-filter: blur(1.75px);
-  -webkit-backdrop-filter: blur(1.75px);
+  backdrop-filter: blur(clamp(1px, 0.35vmin, 3px));
+  -webkit-backdrop-filter: blur(clamp(1px, 0.35vmin, 3px));
   mask-image: radial-gradient(circle, #000 48%, transparent 100%);
   -webkit-mask-image: radial-gradient(circle, #000 48%, transparent 100%);
   content: "";
