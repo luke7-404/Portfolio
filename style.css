@@ -1,0 +1,49 @@
+html,
+body {
+  min-height: 100%;
+  filter: blur(1.6px);
+}
+
+html {
+  background-color: #000;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-color: #000;
+}
+
+.finisher-header {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: #000;
+  background-image: radial-gradient(circle, #e0e1f4 2px, transparent 2px);
+  background-size: 16.5px 16.5px;
+}
+
+.finisher-header > canvas {
+  background-color: transparent !important;
+  pointer-events: none;
+  animation: particle-color-wave 12s linear infinite;
+}
+
+.finisher-header > .header-content {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes particle-color-wave {
+  from {
+    filter: hue-rotate(0deg) saturate(1.5);
+  }
+
+  to {
+    filter: hue-rotate(360deg) saturate(1.5);
+  }
+}
