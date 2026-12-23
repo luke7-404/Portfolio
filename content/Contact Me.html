@@ -32,15 +32,19 @@
           </a>
         </nav>
       </section>
-      <form class="contact-form" id="contact-form">
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/xgaypknw" method="POST">
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
         <label for="contact-subject">Subject</label>
-        <input id="contact-subject" name="subject" type="text" autocomplete="off" required>
+        <input id="contact-subject" name="_subject" type="text" autocomplete="off" required>
         <label for="contact-message">Message</label>
         <textarea id="contact-message" name="message" rows="7" required></textarea>
         <button type="submit">Send message</button>
         <p id="contact-form-status" class="contact-form-status" role="status" aria-live="polite"></p>
       </form>
     </main>
-    <script src="contact.js"></script>
+    <script src="contact.js?v=3"></script>
   </body>
 </html>

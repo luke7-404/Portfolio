@@ -1,0 +1,59 @@
+{
+  "projects": [
+    {
+      "Type": "software",
+      "Title": "Password Generator",
+      "Description": "I wrote this password generator for my freshman year of highschool where I was enrolled in AP Computer Science Principles.",
+      "Date": "12/2023",
+      "tags": ["JavaScript", "Cybersecurity"],
+      "link": "Password_Generator"
+    },
+    {
+      "Type": "software",
+      "Title": "Flappy Bird Recreation",
+      "Description": "I was wanting to learn how to use C# and the Godot game engine",
+      "Date": "03/2024",
+      "tags": [
+        "C#",
+        "Game Developement",
+        "Godot"
+      ],
+      "link": "First-Godot-Game"
+    },
+    {
+      "Type": "software",
+      "Title": "File Rename and Randomize",
+      "Description": "After a break from coding, I wanted to jog my memory by inputting a folder of files and giving them a random name.",
+      "Date": "11/2026",
+      "tags": [
+        "C++",
+        "Learning"
+      ],
+      "link": "fileRename"
+    },
+    {
+      "Type": "software",
+      "Title": "My 2026 Advent of Code",
+      "Description": "For 25 days, I attempt code challenges given by Adventofcode.com",
+      "Date": "12/2026",
+      "tags": [
+        "C++",
+        "Code Challenges",
+        "Learning"
+      ],
+      "link": "AdventCode26"
+    },
+    {
+      "Type": "hardware",
+      "Title": "Bass Rewiring",
+      "Description": "After I learned how to play bass I wanted to redo my electronics in my bass. This is my documentation of it.",
+      "Date": "07/2026",
+      "tags": [
+        "DIY Creator",
+        "OnShape",
+        "3D Print"
+      ],
+      "link": "BassRewiring"
+    }
+  ]
+}

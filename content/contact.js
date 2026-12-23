@@ -1,24 +1,38 @@
 "use strict";
 
-const contactEmail = "ADD_YOUR_EMAIL_HERE";
 const contactForm = document.getElementById("contact-form");
 const contactFormStatus = document.getElementById("contact-form-status");
+const submitButton = contactForm.querySelector('button[type="submit"]');
 
-contactForm.addEventListener("submit", (event) => {
+contactForm.addEventListener("submit", async (event) => {
   event.preventDefault();
 
-  if (contactEmail === "ADD_YOUR_EMAIL_HERE") {
+  if (contactForm.action.endsWith("/YOUR_FORM_ID")) {
     contactFormStatus.textContent =
-      "Add your email address in contact.js to enable message sending.";
+      "Add your Formspree form ID to the form action before sending messages.";
     return;
   }
 
-  const formData = new FormData(contactForm);
-  const mailtoParameters = new URLSearchParams({
-    subject: String(formData.get("subject")),
-    body: String(formData.get("message")),
-  });
+  submitButton.disabled = true;
+  contactFormStatus.textContent = "Sending your message...";
 
-  contactFormStatus.textContent = "Opening your email app...";
-  window.location.href = `mailto:${contactEmail}?${mailtoParameters.toString()}`;
+  try {
+    const response = await fetch(contactForm.action, {
+      method: "POST",
+      body: new FormData(contactForm),
+      headers: { Accept: "application/json" },
+    });
+
+    if (!response.ok) {
+      throw new Error("Formspree rejected the submission.");
+    }
+
+    contactForm.reset();
+    contactFormStatus.textContent = "Thanks, your message has been sent.";
+  } catch {
+    contactFormStatus.textContent =
+      "Your message could not be sent. Please try again later.";
+  } finally {
+    submitButton.disabled = false;
+  }
 });
