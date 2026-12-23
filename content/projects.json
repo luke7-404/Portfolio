@@ -35,7 +35,7 @@
       "Type": "software",
       "Title": "My 2026 Advent of Code",
       "Description": "For 25 days, I attempt code challenges given by Adventofcode.com",
-      "Date": "12/2026",
+      "Date": "11/2026",
       "tags": [
         "C++",
         "Code Challenges",
@@ -54,6 +54,128 @@
         "3D Print"
       ],
       "link": "BassRewiring"
+    },
+    {
+      "Type": "software",
+      "Title": "255M 2019-2023 Block Code",
+      "Description": "During my team's middle school and freshman year, I had wrote the code using V5Blocks, I then later archived these onto GitHub",
+      "Date": "04/2023",
+      "tags": [
+        "Learning",
+        "C++",
+        "Robotics"
+      ],
+      "link": "Old-Vex-Robotics-Code"
+    },
+    {
+      "Type": "software",
+      "Title": "Tic-Tac-Toe in C",
+      "Description": "Wanting to get better at C and programming as a whole, I made CLI version of Tic-Tac-Toe.",
+      "Date": "04/2024",
+      "tags": [
+        "C",
+        "Learning",
+        "Command Line",
+        "Game Developement"
+      ],
+      "link": "TicTacToe-in-C"
+    },
+    {
+      "Type": "software",
+      "Title": "255M Over Under Robot Code",
+      "Description": "This is the first dedicated repo I made for my team to host the codebase for the VEX Over Under season.",
+      "Date": "08/2023",
+      "tags": [
+        "C++",
+        "Robotics",
+        "PID"
+      ],
+      "link": "255M"
+    },
+    {
+      "Type": "software",
+      "Title": "Movie Decider",
+      "Description": "In my spare time I created a Python webscraper to suggest the top 50 IMDB movies",
+      "Date": "03/2024",
+      "tags": [
+        "Python",
+        "Webscraper",
+        "Learning",
+        "beautifulsoup4" 
+      ],
+      "link": "movieDecider"
+    },
+    {
+      "Type": "software",
+      "Title": "Take A Break Notifier",
+      "Description": "After spending long amounts of time at my computer, I thought to make this notifier app with python to give a Windows toast per period of time. A type of pomodoro clock.",
+      "Date": "04/2024",
+      "tags": [
+        "Python",
+        "Windows",
+        "Learning"
+      ],
+      "link": "take-a-break"
+    },
+    {
+      "Type": "software",
+      "Title": "App Organizer",
+      "Description": "I wanted a localized place where I could access all of my development tools.",
+      "Date": "11/2024",
+      "tags": [
+        "Python",
+        "Windows",
+        "JSON"
+      ],
+      "link": "appOrganizer"
+    },
+    {
+      "Type": "software",
+      "Title": "255M High Stakes Robot Code",
+      "Description": "This repo hosts my team's code for the High Stakes season. This repo utlizes PROS, a library for controlling VRC robots, and more complex control systems.",
+      "Date": "05/2024",
+      "tags": [
+        "C++",
+        "Robotics",
+        "PROS"
+      ],
+      "link": "255M-2024-25"
+    },
+    {
+      "Type": "software",
+      "Title": "App Organizer V2",
+      "Description": "Finding displeasure from the first version, I reworked app organizer so that it was less clunky and had a better UI experience.",
+      "Date": "05/2025",
+      "tags": [
+        "Python",
+        "Windows",
+        "JSON"
+      ],
+      "link": "appOrganizer_V2"
+    },
+    {
+      "Type": "software",
+      "Title": "What's Cookin'",
+      "Description": "First website I developed. I wanted to have a place where I could instantly get a recipe and not deal with the hassle that recipe websites have.",
+      "Date": "04/2026",
+      "tags": [
+        "Web Developement",
+        "JavaScript",
+        "MealDB"
+      ],
+      "link": "WhatsCookin"
+    },
+    {
+      "Type": "software",
+      "Title": "This Website",
+      "Description": "As I am entering the second half of my freshman year at WPI, I thought it was about time to make a website for me to present the things I am doing!",
+      "Date": "12/2026",
+      "tags": [
+        "Web Developement",
+        "JavaScript",
+        "JSON"
+      ],
+      "link": "Portfolio"
     }
   ]
 }

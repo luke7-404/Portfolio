@@ -1,0 +1,49 @@
+{
+  "experiences": [
+    {
+      "Start": "2019-08",
+      "Year": "2019",
+      "Range": "through Mar '26",
+      "Title": "VEX Robotics, Team 255M",
+      "Role": "Lead Programmer, Norristown, PA",
+      "YouTube": "https://www.youtube.com/@255Moon",
+      "Highlights": [
+        "Programmed user controls and autonomous routines in C++ using PID control and sensor feedback",
+        "Qualified for the World Championship in 2024 and 2025",
+        "YouTube Channel"
+      ]
+    },
+    {
+      "Start": "2024-06",
+      "Year": "2024",
+      "Range": "Apr '24 - Jul '25",
+      "Title": "STEM Advocate",
+      "Role": "Student Advocate",
+      "Highlights": [
+        "Presented to school board for funding support",
+        "Participated with SASA in the NAC ‘24",
+        "Engaged with state and federal legislators on STEM education policy"
+      ]
+    },
+    {
+      "Start": "2026-08",
+      "Year": "2026",
+      "Range": "Aug - Present",
+      "Title": "WPI Student Organizations",
+      "Role": "Member",
+      "Highlights": [
+        "Joined three engineering and sustainability organizations in my first term:",
+        "Engineers Without Borders",
+        "Green Team",
+        "IEEE"
+      ]
+    }
+  ],
+  "_CertFormat": {
+    "Start": "2026-12",
+    "Year": "2026",
+    "Range": "Date Awarded",
+    "Title": "Certificate 1"
+  }
+}
+

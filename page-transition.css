@@ -325,12 +325,28 @@ html.page-entering.page-entered body {
   padding-left: 1.25rem;
 }
 
-.experience-placeholder .experience-card {
-  border-style: dashed;
+.experience-link {
+  color: #00e5ff;
+  font-weight: 600;
+  text-decoration: none;
 }
 
-.experience-placeholder .experience-highlights {
-  color: #8496aa;
+.experience-link:hover,
+.experience-link:focus-visible {
+  text-decoration: underline;
+}
+
+.experience-empty {
+  margin: 0;
+  border: 1px dashed rgba(0, 229, 255, 0.35);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  color: #b7c8d8;
+  text-align: center;
+}
+
+.experience-timeline:not(:empty) + .experience-empty {
+  display: none;
 }
 
 @media (max-width: 560px) {
