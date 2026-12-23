@@ -71,6 +71,254 @@ html.page-entering.page-entered body {
   text-shadow: 0 0 28px rgba(0, 229, 255, 0.2);
 }
 
+.about-page,
+.experience-page {
+  display: block;
+  width: min(100%, 1120px);
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-top: clamp(5rem, 9vh, 7rem);
+  padding-bottom: 4rem;
+}
+
+.about-page h1,
+.experience-page h1 {
+  margin: 0 0 clamp(2rem, 5vw, 3rem);
+  font-size: clamp(2.8rem, 7vw, 5rem);
+}
+
+.about-page {
+  display: grid;
+  align-content: start;
+  gap: 1.25rem;
+}
+
+.about-panel,
+.experience-card {
+  min-width: 0;
+  border: 1px solid rgba(0, 229, 255, 0.34);
+  border-radius: 0.75rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: rgba(15, 23, 38, 0.86);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.2);
+}
+
+.about-panel h2,
+.experience-card h2 {
+  margin: 0 0 0.7rem;
+  color: #eef7ff;
+  font-size: clamp(1.3rem, 2.5vw, 1.65rem);
+  font-weight: 600;
+}
+
+.about-panel p,
+.experience-card p,
+.experience-highlights {
+  color: #c3d0df;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.about-panel p {
+  margin: 0.65rem 0 0;
+}
+
+.about-work-card {
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.about-work-card:hover,
+.about-work-card:focus-within {
+  border-color: rgba(0, 229, 255, 0.75);
+  background: rgba(20, 31, 49, 0.97);
+}
+
+.about-work-card:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+}
+
+.about-work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-work-tag {
+  border: 1px solid rgba(217, 70, 239, 0.55);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  background: rgba(217, 70, 239, 0.12);
+  color: #f0abfc;
+  font-size: 0.95rem;
+}
+
+.about-work-tags:not(.is-expanded) .about-work-tag:nth-child(n + 10) {
+  display: none;
+}
+
+.about-work-card:hover .about-work-tag:nth-child(n + 10),
+.about-work-card:focus-within .about-work-tag:nth-child(n + 10) {
+  display: inline-flex;
+}
+
+.about-tags-toggle {
+  margin-top: 0.9rem;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #00e5ff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.about-tags-toggle:hover,
+.about-tags-toggle:focus-visible {
+  color: #eef7ff;
+  text-decoration: underline;
+}
+
+.about-tags-toggle:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 4px;
+}
+
+.about-tags-status:empty {
+  display: none;
+}
+
+@media (hover: hover) {
+  .about-tags-toggle {
+    display: none;
+  }
+}
+
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  margin-top: 1.2rem;
+}
+
+.about-links a {
+  color: #00e5ff;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.experience-timeline {
+  position: relative;
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-timeline::before {
+  position: absolute;
+  top: 1.2rem;
+  bottom: 1.2rem;
+  left: 10.15rem;
+  width: 2px;
+  background: linear-gradient(#00e5ff, #d946ef);
+  content: "";
+}
+
+.experience-entry {
+  position: relative;
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 2rem;
+}
+
+.experience-date {
+  display: grid;
+  justify-items: end;
+  gap: 0.35rem;
+  padding-top: 1.2rem;
+  color: #b7c8d8;
+  text-align: right;
+}
+
+.experience-date::after {
+  position: absolute;
+  top: 1.5rem;
+  left: 10rem;
+  width: 0.5rem;
+  aspect-ratio: 1;
+  border: 2px solid #00e5ff;
+  border-radius: 50%;
+  background: #070b13;
+  box-shadow: 0 0 12px rgba(0, 229, 255, 0.55);
+  content: "";
+}
+
+.experience-year {
+  color: #eef7ff;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.experience-range {
+  font-size: 0.9rem;
+}
+
+.experience-card h2 {
+  margin-bottom: 0.3rem;
+}
+
+.experience-card .experience-role {
+  margin: 0;
+}
+
+.experience-highlights {
+  display: grid;
+  gap: 0.35rem;
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+}
+
+.experience-placeholder .experience-card {
+  border-style: dashed;
+}
+
+.experience-placeholder .experience-highlights {
+  color: #8496aa;
+}
+
+@media (max-width: 560px) {
+  .experience-timeline::before {
+    left: 4.15rem;
+  }
+
+  .experience-entry {
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .experience-date {
+    padding-top: 1rem;
+  }
+
+  .experience-date::after {
+    top: 1.3rem;
+    left: 4rem;
+  }
+
+  .experience-range {
+    font-size: 0.75rem;
+  }
+
+  .experience-card {
+    padding: 1rem;
+  }
+}
+
 .project-page {
   display: block;
   width: min(100%, 1100px);
