@@ -88,9 +88,64 @@ html.page-entering.page-entered body {
 }
 
 .about-page {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr);
+  align-items: stretch;
+  gap: clamp(1.5rem, 3vw, 3rem);
+  width: min(calc(100% - 2rem), 1800px);
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.about-page-body {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.about-identity {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  gap: 1.75rem;
+  min-width: 0;
+  min-height: 0;
+}
+
+.about-page h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 7vw, 5rem);
+}
+
+.about-portrait {
+  display: block;
+  width: min(100%, 22rem);
+  aspect-ratio: 4 / 5;
+  max-height: min(65vh, 32rem);
+  border: 1px solid rgba(0, 229, 255, 0.5);
+  border-radius: 0.75rem;
+  background: rgba(15, 23, 38, 0.86);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.28);
+  object-fit: cover;
+  object-position: center 70%;
+}
+
+.about-content {
   display: grid;
   align-content: start;
   gap: 1.25rem;
+  height: calc(100dvh - clamp(5rem, 9vh, 7rem) - 4rem);
+  min-width: 0;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding-right: 0.5rem;
 }
 
 .about-panel,
@@ -196,19 +251,6 @@ html.page-entering.page-entered body {
   }
 }
 
-.about-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.4rem;
-  margin-top: 1.2rem;
-}
-
-.about-links a {
-  color: #00e5ff;
-  font-size: 1.05rem;
-  font-weight: 600;
-}
-
 .experience-timeline {
   position: relative;
   display: grid;
@@ -292,6 +334,44 @@ html.page-entering.page-entered body {
 }
 
 @media (max-width: 560px) {
+  .about-page {
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+    gap: 0.85rem;
+    padding: 5rem 1rem 1rem;
+  }
+
+  .about-identity {
+    gap: 1rem;
+  }
+
+  .about-page h1 {
+    font-size: clamp(1.7rem, 8vw, 2.4rem);
+  }
+
+  .about-portrait {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    max-height: min(45vh, 18rem);
+  }
+
+  .about-content {
+    height: calc(100dvh - 6rem);
+    gap: 0.85rem;
+    padding-right: 0.35rem;
+  }
+
+  .about-panel {
+    padding: 1rem 0.75rem;
+  }
+
+  .about-panel h2 {
+    font-size: 1.15rem;
+  }
+
+  .about-panel p {
+    font-size: 0.95rem;
+  }
+
   .experience-timeline::before {
     left: 4.15rem;
   }

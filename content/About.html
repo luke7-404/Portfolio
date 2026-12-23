@@ -4,44 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | Lucas Longenberger</title>
-    <link rel="stylesheet" href="../page-transition.css?v=2">
+    <link rel="stylesheet" href="../page-transition.css?v=3">
     <script src="../page-transition.js"></script>
     <script src="about.js" defer></script>
   </head>
-  <body class="content-page-body">
+  <body class="content-page-body about-page-body">
     <a class="content-page-back" data-back-navigation href="../index.html" aria-label="Back to navigation">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
         <path d="M19 12H5m7 7-7-7 7-7"></path>
       </svg>
     </a>
     <main class="content-page about-page">
-      <h1>About</h1>
-      <section class="about-panel" aria-labelledby="about-intro-title">
-        <h2 id="about-intro-title">Hi, I'm Lucas</h2>
-        <p>Add introduction here.</p>
-        <p>Add a little more about it.</p>
-      </section>
-      <section class="about-panel" aria-labelledby="about-now-title">
-        <h2 id="about-now-title">What I'm up to now</h2>
-        <p>Add what I'm currently studying, building, or involved in.</p>
-      </section>
-      <section class="about-panel about-work-card" aria-labelledby="about-work-title" tabindex="0">
-        <h2 id="about-work-title">What I work with</h2>
-        <ul class="about-work-tags" id="about-work-tags" aria-label="Skills and technologies"></ul>
-        <button class="about-tags-toggle" id="about-tags-toggle" type="button" aria-expanded="false" hidden>
-          Show all tags
-        </button>
-        <p class="about-tags-status" id="about-tags-status" role="status" aria-live="polite">Loading project tags...</p>
-      </section>
-      <section class="about-panel" aria-labelledby="about-outside-title">
-        <h2 id="about-outside-title">Outside of class</h2>
-        <p>Add a few facts about hobbies.</p>
-        <nav class="about-links" aria-label="More about Lucas">
-          <a href="https://github.com/luke7-404" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/lucaslongenberger/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a href="https://www.instagram.com/lucas7.png/" target="_blank" rel="noopener noreferrer">Instagram</a>
-        </nav>
-      </section>
+      <aside class="about-identity" aria-label="About Lucas">
+        <h1>About</h1>
+        <img
+          class="about-portrait"
+          src="../me.jpeg"
+          alt="Lucas Longenberger"
+          width="460"
+          height="575"
+        >
+      </aside>
+      <div class="about-content">
+        <section class="about-panel" aria-labelledby="about-intro-title">
+          <h2 id="about-intro-title">Hi, I'm Lucas</h2>
+          <p>I'm a first-year Electrical and Computer Engineering and Cybersecurity student at WPI, and I like creating or learning about things I am interested in.</p>
+          <p>Some of these things are low level computer interaction, robotics, and software decomposition. These are most prominent in my interests, however I am open to much more and I love to see other avenues that I can apply my skills to.</p>
+        </section>
+        <section class="about-panel" aria-labelledby="about-now-title">
+          <h2 id="about-now-title">What I'm up to now</h2>
+          <p>In addition to my studies at WPI, I am looking to pick up projects to learn cybersecurity topics and improve my skills with ardiuno.</p>
+          <p>Currently, I am working to repair a Crosley CR66's phono and radio modules and replace them with a Victrola VSC-550BT's phono and bluetooth modules. Aditionally, I am gearing up to start protoyping a robot that resembles Wrench Jr. from Ubisoft's Watch Dogs 2.</p>
+        </section>
+        <section class="about-panel about-work-card" aria-labelledby="about-work-title" tabindex="0">
+          <h2 id="about-work-title">What I work with</h2>
+          <ul class="about-work-tags" id="about-work-tags" aria-label="Skills and technologies"></ul>
+          <button class="about-tags-toggle" id="about-tags-toggle" type="button" aria-expanded="false" hidden>
+            Show all tags
+          </button>
+          <p class="about-tags-status" id="about-tags-status" role="status" aria-live="polite">Loading project tags...</p>
+        </section>
+        <section class="about-panel" aria-labelledby="about-outside-title">
+          <h2 id="about-outside-title">Outside of class</h2>
+          <p>I like to explore music through discovering albums of various genres and learning songs on my bass guitar. I also take up photography time to time and then post select photos on my Instagram account.</p>
+        </section>
+      </div>
     </main>
   </body>
 </html>
